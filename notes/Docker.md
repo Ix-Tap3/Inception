@@ -10,6 +10,10 @@ Les Dockers, contrairement aux VMS ne boot pas leur propre OS, il le partage ave
 ## Docker image
 
 Les images dockers sont des packages comprenant tout ce dont le container a besoin pour fonctionner. Les images sont immuable: une fois build elles ne changent jamais. Elles sont
-composées de plusieurs couches.
+composées de plusieurs couches. Une image peut etre partagee par plusieurs conteneur.
+
+## Write Dockerfiles
+
+
 
 
