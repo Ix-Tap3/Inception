@@ -7,13 +7,22 @@
 
 Les Dockers, contrairement aux VMS ne boot pas leur propre OS, il le partage avec la machine hote. Chacune des deux solutions permette a des services de tourner, mais comme la VM doit boot, c'est beaucoup plus rapide que les VM. Par contre une VM est mieux securisée qu'un container. En effet, la VM est séparée du pc par un hyperviseur qui simule une machine physique, alors que les dockers sont separer du pc hote par le kernel. -> les Dockers sont des processus.
 
-## Docker image
+## Fonctionnement
+
+### Docker image
 
 Les images dockers sont des packages comprenant tout ce dont le container a besoin pour fonctionner. Les images sont immuable: une fois build elles ne changent jamais. Elles sont
 composées de plusieurs couches. Une image peut etre partagee par plusieurs conteneur.
 
-## Write Dockerfiles
+### Dockerfiles
 
+Le Dockerfile permet de build l'image du container
 
+## Commandes de bases:
 
-
+```bash
+docker build .
+```
+```bash
+docker build -t name .
+```
