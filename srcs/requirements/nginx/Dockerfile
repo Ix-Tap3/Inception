@@ -6,13 +6,13 @@ RUN		apt-get update && \
 		apt-get install openssl -y
 
 RUN		mkdir -p /etc/nginx/ssl && \
-		openssl -req -x509 -nodes -out /etc/nginx/ssl/inception.crt \
-		-keyout /etc/ssl/inception.key \\
+		openssl req -x509 -nodes -out /etc/nginx/ssl/inception.crt \
+		-keyout /etc/ssl/inception.key \
 		-subj "/C=FR/ST=NAQ/L=Angouleme/O=42/OU=42/CN=pcaplat.42.fr/UID=pcaplat"
 
 RUN		mkdir -p /var/run/nginx && \
-		chmod 755 /var/www/WordPress && \
-		chown -R www-data:www-data /var/www/WordPress
+		chmod 755 /var/www/html/ && \
+		chown -R www-data:www-data /var/www/html
 
 COPY	conf/nginx.conf	/etc/nginx/nginx.conf
 
