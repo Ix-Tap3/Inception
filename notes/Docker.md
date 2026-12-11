@@ -26,3 +26,12 @@ docker build .
 ```bash
 docker build -t name .
 ```
+```bash
+docker rmi image:version
+```
+```bash
+docker rm container
+```
+```bash
+docker ps -a
+```
